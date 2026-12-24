@@ -1,10 +1,14 @@
 #EXTM3U x-tvg-url="https://itv.19860519.xyz/output/tv.xml.gz"
-# Generated: 2026-12-24T14:08:58.273300
+# Generated: 2026-12-24T16:20:51.355364
 # Total channels: 2
 # NOTE: 只列实测到 1080P 及以上的频道，按清晰度排序
 
-# ----- 📡卫视频道 (2个频道) -----
-#EXTINF:-1 tvg-id="45" group-title="📡卫视频道" res="3840x2160" fps="25",河北卫视
-http://183.129.255.66:8480/hls/39/index.m3u8
-#EXTINF:-1 tvg-id="28" group-title="📡卫视频道" res="1920x1080" fps="25",浙江卫视
-http://183.129.255.66:8480/hls/27/index.m3u8
+# ----- 📺央视频道 (2个频道) -----
+#EXTINF:-1 tvg-id="8" group-title="📺央视频道" res="1920x1080" fps="25",CCTV-7
+http://218.104.239.114:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="8" group-title="📺央视频道" res="1920x1080" fps="25",CCTV-7
+http://183.129.255.66:8480/hls/8/index.m3u8
+#EXTINF:-1 tvg-id="8" group-title="📺央视频道" res="1920x1080" fps="25",CCTV-7
+http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="17" group-title="📺央视频道" res="1920x1080" fps="25",CCTV-17
+http://183.129.255.66:8480/hls/18/index.m3u8
