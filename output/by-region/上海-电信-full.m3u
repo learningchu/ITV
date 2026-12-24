@@ -461,8 +461,6 @@ http://180.165.56.206:4022/rtp/233.18.204.222:5140
 #EXTINF:-1,西藏卫视
 http://180.165.58.191:4022/rtp/233.18.204.222:5140
 #EXTINF:-1,陕西卫视
-http://stream.snrtv.com/sxbc-star-hmnqWZ.m3u8
-#EXTINF:-1,陕西卫视
 http://180.165.51.187:4022/rtp/233.18.204.223:5140
 #EXTINF:-1,陕西卫视
 http://180.165.56.206:4022/rtp/233.18.204.223:5140
@@ -2396,8 +2394,6 @@ http://173.208.234.146/live/vlxjyy.m3u8
 http://www.guzhenm.com:7004/hls/hd-live.m3u8
 #EXTINF:-1,固镇新闻频道
 http://www.guzhenm.com:7001/hls/hd-live.m3u8
-#EXTINF:-1,壶关电视台
-http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
 #EXTINF:-1,大丰新闻综合
 http://dafeng-tv-hls.cm.jstv.com/dafeng-tv/dafengyt.m3u8
 #EXTINF:-1,大时代
