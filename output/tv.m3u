@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://itv.19860519.xyz/output/tv.xml.gz"
-# Generated: 2026-12-24T23:15:40.379370
+# Generated: 2026-12-25T05:00:31.736272
 # Total channels: 46
 
 # ----- 📺央视频道 (18个频道) -----
@@ -133,13 +133,13 @@ http://218.104.239.114:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid
 http://183.129.255.66:8480/hls/27/index.m3u8
 #EXTINF:-1 tvg-id="32" group-title="📡卫视频道",安徽卫视
 http://183.129.255.66:8480/hls/40/index.m3u8
-#EXTINF:-1 tvg-id="41" group-title="📡卫视频道",东南卫视
+#EXTINF:-1 tvg-id="41" group-title="📡卫视频道" res="640x360" fps="25",东南卫视
 http://183.129.255.66:8480/hls/30/index.m3u8
 #EXTINF:-1 tvg-id="38" group-title="📡卫视频道" res="1920x1080" fps="25",山东卫视
 http://218.104.239.114:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="38" group-title="📡卫视频道" res="1920x1080" fps="25",山东卫视
 http://183.129.255.66:8480/hls/35/index.m3u8
-#EXTINF:-1 tvg-id="47" group-title="📡卫视频道",河南卫视
+#EXTINF:-1 tvg-id="47" group-title="📡卫视频道" res="1920x1080" fps="25",河南卫视
 http://183.129.255.66:8480/hls/38/index.m3u8
 #EXTINF:-1 tvg-id="48" group-title="📡卫视频道",湖北卫视
 http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472496
@@ -169,7 +169,7 @@ http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472506
 http://183.129.255.66:8480/hls/48/index.m3u8
 #EXTINF:-1 tvg-id="57" group-title="📡卫视频道",新疆卫视
 http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
-#EXTINF:-1 tvg-id="21" group-title="📡卫视频道",海峡卫视
+#EXTINF:-1 tvg-id="21" group-title="📡卫视频道" res="1920x1080" fps="25",海峡卫视
 http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="70" group-title="📡卫视频道",康巴卫视
 http://110.185.237.164:8888/hls/30/index.m3u8

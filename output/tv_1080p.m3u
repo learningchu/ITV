@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://itv.19860519.xyz/output/tv.xml.gz"
-# Generated: 2026-12-24T23:15:40.485669
-# Total channels: 3
+# Generated: 2026-12-25T05:00:31.817334
+# Total channels: 5
 # NOTE: 只列实测到 1080P 及以上的频道，按清晰度排序
 
-# ----- 📡卫视频道 (3个频道) -----
+# ----- 📡卫视频道 (5个频道) -----
 #EXTINF:-1 tvg-id="28" group-title="📡卫视频道" res="1920x1080" fps="25",浙江卫视
 http://218.104.239.114:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="28" group-title="📡卫视频道" res="1920x1080" fps="25",浙江卫视
@@ -12,7 +12,11 @@ http://183.129.255.66:8480/hls/27/index.m3u8
 http://218.104.239.114:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="38" group-title="📡卫视频道" res="1920x1080" fps="25",山东卫视
 http://183.129.255.66:8480/hls/35/index.m3u8
+#EXTINF:-1 tvg-id="47" group-title="📡卫视频道" res="1920x1080" fps="25",河南卫视
+http://183.129.255.66:8480/hls/38/index.m3u8
 #EXTINF:-1 tvg-id="27" group-title="📡卫视频道" res="1920x1080" fps="25",湖南卫视
 http://218.104.239.114:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="27" group-title="📡卫视频道" res="1920x1080" fps="25",湖南卫视
 http://183.129.255.66:8480/hls/32/index.m3u8
+#EXTINF:-1 tvg-id="21" group-title="📡卫视频道" res="1920x1080" fps="25",海峡卫视
+http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
